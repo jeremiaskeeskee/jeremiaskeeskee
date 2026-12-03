@@ -19,14 +19,14 @@
 
 ## 👨‍💻 About Me
 
-I'm a Brazilian **front-end developer** from São José, Santa Catarina, passionate about turning ideas into **fast, modern and user-friendly websites**.
+I'm a Brazilian **junior full stack developer** from São José, Santa Catarina, passionate about turning ideas into **fast, modern and user-friendly websites**.
 
 I build websites and landing pages for **clinics, healthcare professionals and local businesses** — from the first layout idea to the live site — with a focus on clean design, responsiveness and clear calls to action.
 
 - 🎓 **Systems Analysis and Development** student
 - 💼 Freelance web developer
-- 🌍 Intermediate **English** — I also teach it to beginners
-- 🎯 Open to **internships** and **junior front-end / full stack** roles (remote or hybrid)
+- 🌍 Intermediate **English**
+- 🎯 Open to **internships** and **junior full stack** roles (remote or hybrid)
 
 ---
 
@@ -87,8 +87,6 @@ My first complete **full stack project** — front-end, back-end and database wo
 
 - 🏥 **Clinic & therapist websites** — institutional sites for healthcare professionals offering online sessions
 - 🇺🇸 **English course landing page** — conversion-focused page with direct WhatsApp booking
-- 🎁 **Handmade gift store** — product showcase site for seasonal dates
-- ✨ **Subscription service website** — modern landing page with interactive sections
 
 ---
 
